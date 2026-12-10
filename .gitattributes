@@ -1,0 +1,7 @@
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/README.devel.txt export-ignore
+/phpunit.xml export-ignore
+/tests export-ignore
+/web export-ignore
